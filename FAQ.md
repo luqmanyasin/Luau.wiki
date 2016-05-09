@@ -1,5 +1,5 @@
 # Welcome to the Luau FAQ!
-
+___
 ## What is Luau?
 Luau is a simple PHP powered URL shortener; with AJAX and JSON dependencies.
 
