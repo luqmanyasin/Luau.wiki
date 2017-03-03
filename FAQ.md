@@ -21,5 +21,5 @@ Luau currently makes use of the following libraries:
 - notify.js
 - clipboard.js
 - Font Awesome
-- jQuery
+- jQuery.  
 All of the above are predefined in *index.php* using cdn's
